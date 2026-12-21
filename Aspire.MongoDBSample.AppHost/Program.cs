@@ -3,6 +3,6 @@
 var mongo = builder.AddMongoDB("mongo");
 var mongodb = mongo.AddDatabase("mongodb");
 
-builder.AddProject<Projects.Aspire_MongoDBSample_RESTful>("aspire-mongodbsample-restful").WithReference(mongodb);
+builder.AddDotnetProject("aspire-mongodbsample-restful", "../Aspire.MongoDBSample.RESTful/Aspire.MongoDBSample.RESTful.csproj").WithReference(mongodb);
 
 builder.Build().Run();
